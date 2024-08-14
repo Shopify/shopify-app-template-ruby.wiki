@@ -2,6 +2,9 @@ The template comes set up by default to use a React frontend that runs on a sepa
 
 However, for some apps it might make more sense to use Rails views with Stimulus. This page covers changing this template to run that way.
 
+> [!NOTE]
+> Please note this guide assumes the app is running on Rails 7 and already has importmaps set up.
+
 ## 1. Detach React frontend
 
 All of the React frontend is contained in the `web/frontend` folder, so you can remove it completely:
@@ -10,9 +13,9 @@ All of the React frontend is contained in the `web/frontend` folder, so you can 
 rm -rf web/frontend
 ```
 
-In `web/app/controllers/home_controller.rb`:
+In `web/app/controllers/home_controller.rb`, stop rendering the React frontend in `HomeController#index`:
 
-- Replace react frontend paths with layout:
+- Replace React paths with layout:
 
   ```diff
   -DEV_INDEX_PATH = Rails.root.join("frontend")
