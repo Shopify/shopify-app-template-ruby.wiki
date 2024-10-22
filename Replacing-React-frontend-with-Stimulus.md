@@ -38,7 +38,7 @@ In `web/app/controllers/home_controller.rb`, stop rendering the React frontend i
   end
   ```
 
-- Create a new home view in `web/views/home/index.html.erb`:
+- Create a new home view in `web/app/views/home/index.html.erb`:
 
   ```html
   <div>
