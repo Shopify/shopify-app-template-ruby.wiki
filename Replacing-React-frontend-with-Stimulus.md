@@ -102,6 +102,18 @@ In `web/app/views/layouts/embedded_app.html.erb` ([see example](https://github.c
 
 - Calling `<%= yield %>` in the `<body>` of the page
 
-## 4. Next steps
+## 4. Shopify CLI
+
+If you're using the Shopify CLI you need to change the role in the `shopify.web.toml` from `backend` to `frontend`, like so:
+
+```diff
+- roles = ["backend"]
++ roles = ["frontend"]
+
+[commands]
+dev = "bin/rails server"
+```
+
+## 5. Next steps
 
 This will make it possible to create Stimulus controllers as in other Rails apps, for instance following their [getting started guide](https://stimulus.hotwired.dev/handbook/hello-stimulus#it-all-starts-with-html).
